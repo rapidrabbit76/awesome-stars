@@ -169,6 +169,7 @@
 
 ## Python 
 
+- [vujoboy/Delta-Plotter-Path-Generator](https://github.com/vujoboy/Delta-Plotter-Path-Generator) - A Python-based path generator for a DIY delta pen plotter. Converts images into optimized drawing paths using contour tracing, offsets, fills, amplitude-modulated lines, and more. Uses a layer-based w
 - [Tygb99/kakaocli-skill](https://github.com/Tygb99/kakaocli-skill) - macOS kakaocli 카카오톡 조회·보내기 에이전트 스킬
 - [zed-industries/awesome-gpui](https://github.com/zed-industries/awesome-gpui) - Awesome projects, built with or for GPUI!
 - [rw-r-r-0644/bc250-core-unlock](https://github.com/rw-r-r-0644/bc250-core-unlock) - Unlock 2 extra cores on the AMD BC-250
