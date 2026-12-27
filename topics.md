@@ -414,6 +414,7 @@
 - [haltakov/natural-language-image-search](https://github.com/haltakov/natural-language-image-search) - Search photos on Unsplash using natural language
 - [KevinMusgrave/pytorch-metric-learning](https://github.com/KevinMusgrave/pytorch-metric-learning) - Train and evaluate embeddings for similarity search with PyTorch. Includes contrastive losses, hard example mining, samplers, and retrieval metrics.
 - [richzhang/colorization-pytorch](https://github.com/richzhang/colorization-pytorch) - PyTorch reimplementation of Interactive Deep Colorization
+- [Lornatang/srgan](https://github.com/Lornatang/srgan) - PyTorch implementation of SRGAN and SRResNet for 2×, 4× and 8× image super-resolution. Includes pretrained models, resumable training, evaluation and inference.
 - [sudheerachary/Manga_Colorization](https://github.com/sudheerachary/Manga_Colorization) - cGAN-based Manga Colorization Using a Single Training Image.
 
 ## cpp 
@@ -485,6 +486,7 @@
 - [ziwei-jiang/AdaIN-Style-Transfer-PyTorch](https://github.com/ziwei-jiang/AdaIN-Style-Transfer-PyTorch) - A Pytorch implementation of Style Transfer with Adaptive Instance Normalization based on the paper Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization.
 - [richzhang/colorization-pytorch](https://github.com/richzhang/colorization-pytorch) - PyTorch reimplementation of Interactive Deep Colorization
 - [lucidrains/nuwa-pytorch](https://github.com/lucidrains/nuwa-pytorch) - Implementation of NÜWA, state of the art attention network for text to video synthesis, in Pytorch
+- [Lornatang/srgan](https://github.com/Lornatang/srgan) - PyTorch implementation of SRGAN and SRResNet for 2×, 4× and 8× image super-resolution. Includes pretrained models, resumable training, evaluation and inference.
 - [huangzh13/StyleGAN.pytorch](https://github.com/huangzh13/StyleGAN.pytorch) - A PyTorch implementation for StyleGAN with full features.
 - [wandb/wandb](https://github.com/wandb/wandb) - The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production.
 - [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) - Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.
@@ -1182,7 +1184,7 @@
 - [aladdinpersson/Machine-Learning-Collection](https://github.com/aladdinpersson/Machine-Learning-Collection) - A resource for learning about Machine learning & Deep Learning
 - [timesler/facenet-pytorch](https://github.com/timesler/facenet-pytorch) - Pretrained Pytorch face detection (MTCNN) and facial recognition (InceptionResnet) models
 - [naoto0804/pytorch-AdaIN](https://github.com/naoto0804/pytorch-AdaIN) - Unofficial pytorch implementation of 'Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization' [Huang+, ICCV2017]
-- [Lornatang/SRGAN-PyTorch](https://github.com/Lornatang/SRGAN-PyTorch) - A simple and complete implementation of super-resolution paper.
+- [Lornatang/srgan](https://github.com/Lornatang/srgan) - PyTorch implementation of SRGAN and SRResNet for 2×, 4× and 8× image super-resolution. Includes pretrained models, resumable training, evaluation and inference.
 - [huangzh13/StyleGAN.pytorch](https://github.com/huangzh13/StyleGAN.pytorch) - A PyTorch implementation for StyleGAN with full features.
 - [wandb/wandb](https://github.com/wandb/wandb) - The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production.
 - [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) - Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.
