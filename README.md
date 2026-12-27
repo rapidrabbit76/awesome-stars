@@ -348,7 +348,7 @@
 - [rosinality/swapping-autoencoder-pytorch](https://github.com/rosinality/swapping-autoencoder-pytorch) - Unofficial implementation of Swapping Autoencoder for Deep Image Manipulation (https://arxiv.org/abs/2007.00653) in PyTorch
 - [naoto0804/pytorch-AdaIN](https://github.com/naoto0804/pytorch-AdaIN) - Unofficial pytorch implementation of 'Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization' [Huang+, ICCV2017]
 - [ZitongYu/CDCN](https://github.com/ZitongYu/CDCN) - Central Difference Convolutional Networks (CVPR'20)
-- [Lornatang/SRGAN-PyTorch](https://github.com/Lornatang/SRGAN-PyTorch) - A simple and complete implementation of super-resolution paper.
+- [Lornatang/srgan](https://github.com/Lornatang/srgan) - PyTorch implementation of SRGAN and SRResNet for 2×, 4× and 8× image super-resolution. Includes pretrained models, resumable training, evaluation and inference.
 - [albumentations-team/albumentations_examples](https://github.com/albumentations-team/albumentations_examples) - Augmentations usage examples for albumentations library
 - [huangzh13/StyleGAN.pytorch](https://github.com/huangzh13/StyleGAN.pytorch) - A PyTorch implementation for StyleGAN with full features.
 - [containers/podman-compose](https://github.com/containers/podman-compose) - a script to run docker-compose.yml using podman
