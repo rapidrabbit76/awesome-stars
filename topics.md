@@ -143,6 +143,7 @@
 - [tui](#tui)
 - [typescript](#typescript)
 - [ui](#ui)
+- [vibe-coding](#vibe-coding)
 - [video](#video)
 - [vim](#vim)
 - [vpn](#vpn)
@@ -897,7 +898,7 @@
 - [3x-haust/gitdb](https://github.com/3x-haust/gitdb) - Use a GitHub repo as your app's database: tables and SQL, encrypted if you want, every write a commit.
 - [awalol/DS5Dongle](https://github.com/awalol/DS5Dongle) - Turn your Pico 2 W into a DualSense 5 dongle.
 - [loteran/DS5Dongle](https://github.com/loteran/DS5Dongle) - Fork of awalol/DS5Dongle — adds Audio Auto Haptics: game sound → DualSense and DualSense Edge rumble over Bluetooth
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - The open-source CapCut alternative
+- [OpenCut-app/editor](https://github.com/OpenCut-app/editor) - The open-source CapCut alternative
 - [VRSEN/OpenSwarm](https://github.com/VRSEN/OpenSwarm) - Claude code for everything except coding
 - [civilian7/sql-tutorial](https://github.com/civilian7/sql-tutorial) - SQL tutorial with realistic e-commerce database — 30 tables, 690K rows, 21 lessons, 270 exercises. SQLite/MySQL/PostgreSQL. Bilingual (ko/en).
 - [lcoutodemos/clui-cc](https://github.com/lcoutodemos/clui-cc) - Clui CC — Command Line User Interface for Claude Code
@@ -1056,7 +1057,6 @@
 - [hccho2/Tacotron2-Wavenet-Korean-TTS](https://github.com/hccho2/Tacotron2-Wavenet-Korean-TTS) - Korean TTS, Tacotron2, Wavenet
 - [kvfrans/deepcolor](https://github.com/kvfrans/deepcolor) - Automatic coloring and shading of manga-style lineart, using Tensorflow + cGANs
 - [ktaebum/AttentionedDeepPaint](https://github.com/ktaebum/AttentionedDeepPaint) - Automatic Colorization of Anime Sketch Image
-- [lllyasviel/sketchKeras](https://github.com/lllyasviel/sketchKeras) - an u-net with some algorithm to take sketch from paints
 
 ## physics 
 
@@ -1347,6 +1347,11 @@
 ## ui 
 
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+
+## vibe-coding 
+
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha
+- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first Multi-agent orchestration for Claude Code
 
 ## video 
 
